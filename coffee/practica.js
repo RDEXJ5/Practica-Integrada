@@ -93,7 +93,7 @@ function eliminarProducto() {
 
 let carritoActual = [];
 
-function pintarMenuCliente() {
+function MenuCliente() {
     let tabla = document.getElementById("menu-cliente");
     if (tabla == null) return;
 
@@ -109,7 +109,7 @@ function pintarMenuCliente() {
     }
 }
 
-function renderizarCarritoCliente() {
+function CarritoCliente() {
     let tabla = document.getElementById("carrito-cliente");
     if (tabla == null) return;
 
@@ -276,6 +276,6 @@ function listarPedidosPorCliente() {
 
 
 listarProductos();         
-pintarMenuCliente();       
-renderizarCarritoCliente();
+MenuCliente();       
+CarritoCliente();
 actualizarClientesDropdown();
