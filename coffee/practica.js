@@ -236,7 +236,7 @@ function actualizarClientesDropdown() {
     select.value = valorGuardado;
 }
 
-function listarPedidosPorCliente() {
+function PedidosCliente() {
     let select = document.getElementById("filtro-cliente");
     let tabla = document.getElementById("lista-pedidos-caja");
     if (select == null || tabla == null) return;
